@@ -26,9 +26,9 @@ The site uses the same Tchaikovsky recording, “Dance of the Sugar Plum Fairy�
 - `styles.css` — design system, layout, animation and responsive rules
 - `app.js` — snow, globe interaction, envelope interaction, music, modals, wishes and fireworks
 - `content.js` — story and letter copy
-- `assets/` — local illustrations and decorative artwork
+- `` — local illustrations and decorative artwork
 
-All images used by the page are stored in `assets/`; the layout does not depend on Pinterest or other external image URLs. External font and audio requests need an internet connection.
+All images used by the page are stored in ``; the layout does not depend on Pinterest or other external image URLs. External font and audio requests need an internet connection.
 
 
 ## REVISION 10 — focused placement corrections

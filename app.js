@@ -47,11 +47,11 @@
   const art=$('#modalArt');art.innerHTML='';
   if(key==='tree'){
    // The wishing-tree room stays intentionally simple: only the Christmas tree.
-   const tree=document.createElement('img');tree.src='assets/christmas-tree-premium.png';tree.alt='Нарядная ёлка желаний с золотыми огоньками';tree.className='tree-modal-art';art.append(tree);
+   const tree=document.createElement('img');tree.src='christmas-tree-premium.png';tree.alt='Нарядная ёлка желаний с золотыми огоньками';tree.className='tree-modal-art';art.append(tree);
   }else if(key==='stars'){
    // The supplied night-sky artwork belongs inside the opened Under the Same Sky letter.
    const scene=document.createElement('div');scene.className='same-sky-modal-scene';
-   const sky=document.createElement('img');sky.className='same-sky-artwork';sky.src='assets/same-sky-artwork.png';sky.alt='Фиолетовое звёздное небо с золотыми подвесными звёздами';
+   const sky=document.createElement('img');sky.className='same-sky-artwork';sky.src='same-sky-artwork.png';sky.alt='Фиолетовое звёздное небо с золотыми подвесными звёздами';
    const constellation=document.createElement('div');constellation.className='same-sky-modal-constellation';constellation.innerHTML='<span>✦</span><i></i><span>✧</span><i></i><span>✦</span><small>A &amp; V · ALWAYS UNDER ONE SKY</small>';
    scene.append(sky,constellation);art.append(scene);
    scene.addEventListener('pointermove',e=>{if(e.pointerType==='touch'||reduce)return;const r=scene.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;sky.style.transform=`translate3d(${px*-9}px,${py*-8}px,0) scale(1.035)`;constellation.style.transform=`translate3d(${px*4}px,${py*3}px,0)`});
@@ -59,8 +59,8 @@
   }else if(key==='wish'){
    // The puppy appears only after opening “Оставь желание среди звёзд”.
    const scene=document.createElement('div');scene.className='wish-puppy-scene';
-   const sky=document.createElement('img');sky.className='wish-puppy-sky';sky.src='assets/same-sky-artwork.png';sky.alt='Мягкое звёздное небо';
-   const puppy=document.createElement('img');puppy.className='wish-modal-puppy';puppy.src='assets/arushka-dream-puppy.png';puppy.alt='Корги в праздничном зелёном свитере — заветная мечта';
+   const sky=document.createElement('img');sky.className='wish-puppy-sky';sky.src='same-sky-artwork.png';sky.alt='Мягкое звёздное небо';
+   const puppy=document.createElement('img');puppy.className='wish-modal-puppy';puppy.src='arushka-dream-puppy.png';puppy.alt='Корги в праздничном зелёном свитере — заветная мечта';
    const stars=document.createElement('div');stars.className='wish-modal-stars';stars.setAttribute('aria-hidden','true');stars.innerHTML='<span>✧</span><span>✦</span><span>✧</span><span>✦</span>';
    scene.append(sky,stars,puppy);art.append(scene);
   }else if(data.art==='constellation'){
